@@ -34,6 +34,9 @@ export default function App() {
       if (id === 'imotorlog' || id === 'motorlog') {
         return 'imotorlog';
       }
+      if (id === 'bznscard' || id === 'bznscards' || id === 'bzns-card' || id === 'bzns-cards') {
+        return 'bznscards';
+      }
       if (id === 'isounds') {
         return 'isounds';
       }

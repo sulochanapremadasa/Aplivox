@@ -23,7 +23,7 @@ export interface AppPrivacyPolicy {
 }
 
 export interface MobileApp {
-  id: 'isounds' | 'myhabitsbloom' | 'imotorlog';
+  id: 'isounds' | 'myhabitsbloom' | 'imotorlog' | 'bznscards';
   name: string;
   shortName: string;
   tagline: string;
@@ -410,6 +410,137 @@ export const APPS_DATA: MobileApp[] = [
       ],
     },
   },
+  {
+    id: 'bznscards',
+    name: 'BZNS Cards',
+    shortName: 'BZNS Cards',
+    tagline: 'Your digital business card wallet.',
+    heroHeadline: 'Scan business cards. Find the right contact. Follow up in a tap.',
+    category: 'Business / Productivity & Utilities',
+    badge: 'Mobile App',
+    accentColor: 'amber',
+    accentBorder: 'border-amber-500/30 hover:border-amber-500/60',
+    accentBg: 'bg-amber-500/10',
+    accentText: 'text-amber-400',
+    videoSrc: './assets/aistudio/BZNS_Card_Promo_2082f6ce.mp4',
+    description:
+      'Turn the business cards you collect into contacts you can actually find. Scan front and double-sided cards with on-device text recognition, add meeting notes and color-coded tags, and follow up in a tap via Call, Messages, WhatsApp, or Apple Contacts.',
+    highlights: [
+      'Front & double-sided business card scanning with on-device text recognition (OCR)',
+      'Search by name, company, notes, or printed card text with Favorites & custom color tags',
+      'One-tap follow-up via Phone Call, Messages, WhatsApp, and save to iPhone Contacts',
+      'List & scan-card views with flip-to-back inspection, editing, sharing & Light/Dark modes',
+      'Start free with optional BZNS Cards Pro upgrade via Apple StoreKit',
+    ],
+    privacyHighlight:
+      'On-device OCR and local sandboxed storage. Card scans, notes, and tags stay on your iPhone. Contacts are only saved when you tap Contacts. Optional Pro upgrade via Apple StoreKit.',
+    specs: {
+      platform: 'iOS 16.0 or later',
+      currentVersion: 'Version 1.0.0',
+      pricing: 'Free with BZNS Cards Pro In-App Purchases',
+      storageMode: 'On-Device Card Wallet & Image Store',
+      internetRequired: 'No (Offline scanning & search; network only for StoreKit purchases & messaging)',
+      ageRating: 'Rated 4+ (Business & Productivity)',
+    },
+    privacyPolicy: {
+      appName: 'BZNS Cards',
+      appIdentifier: 'com.aplivox.bznscards',
+      path: '/privacy/bznscards',
+      canonicalUrl: 'https://aplivox.com/privacy/bznscards',
+      effectiveDate: 'November 28, 2026',
+      lastUpdated: 'November 28, 2026',
+      summary:
+        'BZNS Cards is engineered as a private, on-device business card scanner and digital wallet for iPhone. Camera scans, on-device text recognition (OCR), contact details, meeting notes, and custom tags are stored strictly on your device. We never upload your business cards to ApliVox servers, never read your existing address book in the background, and only add a contact to Apple Contacts or open Messages, Phone, or WhatsApp when you explicitly tap those actions. Optional BZNS Cards Pro upgrades are processed securely via Apple StoreKit.',
+      contactEmail: 'support@aplivox.com',
+      appStoreNutrition: {
+        dataCollected: 'In-App Purchase History (processed via Apple StoreKit for BZNS Cards Pro)',
+        dataLinkedToYou: 'Purchase records handled by Apple StoreKit (not linked to scanned cards or contacts)',
+        dataUsedToTrackYou: 'None',
+        onDeviceStorage: 'Scanned front/back card images, OCR text, notes, tags, and favorites',
+      },
+      sections: [
+        {
+          id: 'introduction',
+          title: '1. Introduction & Privacy-First Architecture',
+          content: [
+            'ApliVox ("we", "us", or "our") developed BZNS Cards as an offline-first business card scanner and digital contact wallet for iOS.',
+            'This Privacy Policy explains how BZNS Cards handles camera capture, on-device text recognition, local card storage, optional iPhone Contacts export, quick follow-up integrations, and Apple StoreKit In-App Purchases.',
+            'BZNS Cards requires no user account or cloud login, contains zero third-party advertising SDKs, and does not sell, rent, or transmit your business cards or contact notes to ApliVox or third-party data brokers.',
+          ],
+        },
+        {
+          id: 'camera-ocr',
+          title: '2. Camera Access & On-Device Text Recognition (OCR)',
+          content: [
+            'Camera Permission: BZNS Cards requests access to your iPhone camera solely so you can photograph the front and back of physical business cards, preview the scan, and rotate or retake the image before saving.',
+            'On-Device Text Recognition: Printed text on scanned business cards (such as names, job titles, company names, phone numbers, email addresses, and websites) is read strictly on your device using local iOS text recognition frameworks. Neither your card images nor the extracted text are sent to external OCR servers or used to train machine learning models.',
+            'Local Scan Storage: Saved card images (front and back) and extracted details remain inside your device’s sandboxed app storage.',
+          ],
+        },
+        {
+          id: 'local-storage',
+          title: '3. Saved Cards, Notes, Tags & Local Storage',
+          content: [
+            'On-Device Wallet Database: All saved business cards, meeting notes, custom color-coded tags (such as Clients, Suppliers, or Conference Leads), and Favorites flags are stored locally on your iPhone.',
+            'No Remote Syncing by ApliVox: ApliVox does not operate cloud servers that store, index, or inspect your collected business cards.',
+            'iOS Device Backups: If you enable Apple iCloud Device Backup in iOS Settings, your local app data may be included in your personal, encrypted iCloud backup managed under Apple’s privacy and security controls.',
+          ],
+        },
+        {
+          id: 'contacts-followup',
+          title: '4. iPhone Contacts Export & One-Tap Follow-Up Actions',
+          content: [
+            'Write-Only Contacts Action: BZNS Cards never reads, imports, or uploads your existing iPhone Contacts address book. Contacts permission is requested only if you tap the "Contacts" button on a saved card to export that specific card’s details into the Apple Contacts app.',
+            'One-Tap Follow-Up (Call, Messages, WhatsApp): Tapping Call, Messages, or WhatsApp on a saved card invokes standard iOS system actions (such as tel:, sms:, or WhatsApp deep links) to open your chosen app with the saved phone number. ApliVox does not monitor your phone calls, text messages, or chats.',
+            'Sharing Cards: When you tap Share on a card, the iOS Share Sheet lets you choose the recipient or app. Any information you share externally is governed by the privacy policy of the destination service you select (for example, Apple Messages or WhatsApp).',
+          ],
+        },
+        {
+          id: 'in-app-purchases',
+          title: '5. In-App Purchases & BZNS Cards Pro (Apple StoreKit)',
+          content: [
+            'Free Version & BZNS Cards Pro: You can download and use BZNS Cards for free, with an optional upgrade to BZNS Cards Pro unlocked inside the app.',
+            'Payment Processing by Apple: All In-App Purchases, subscriptions, and one-time unlocks are billed and processed exclusively by Apple Inc. through Apple StoreKit. ApliVox never collects, accesses, or stores your credit card numbers, billing addresses, or Apple ID credentials.',
+            'Subscriptions & Restore Purchases: If you purchase an auto-renewable subscription, it renews automatically unless canceled at least 24 hours before the end of the current period in iOS Settings > [Your Name] > Subscriptions. You can restore previous BZNS Cards Pro purchases on any compatible iOS device signed into the same Apple ID using the Restore Purchases option in the app.',
+          ],
+        },
+        {
+          id: 'analytics-tracking',
+          title: '6. Analytics, Advertising & Tracking',
+          content: [
+            'Zero Cross-App Tracking: BZNS Cards does not integrate third-party advertising networks, behavioral tracking SDKs, or analytics trackers (Data Used to Track You: None).',
+            'Crash Diagnostics: Only anonymized crash logs that you have opted in to share with developers via iOS Settings (Privacy & Security > Analytics & Improvements) may be made available in aggregate through Apple App Store Connect to improve app stability.',
+          ],
+        },
+        {
+          id: 'data-control',
+          title: '7. Data Retention, Editing & Deletion',
+          content: [
+            'Full User Control: You can edit, update, or permanently delete any saved business card, photo, note, or custom tag at any time directly inside BZNS Cards.',
+            'Complete Removal: Uninstalling BZNS Cards from your iPhone immediately removes all locally stored card scans and database records from your device sandbox.',
+          ],
+        },
+        {
+          id: 'children-privacy',
+          title: "8. Children's Privacy & Compliance",
+          content: [
+            'BZNS Cards is rated 4+ and complies with applicable privacy regulations including GDPR, CCPA, and COPPA. ApliVox does not knowingly collect personal information from children under 13.',
+          ],
+        },
+        {
+          id: 'contact',
+          title: '9. Support & Contact Information',
+          content: [
+            'If you have any questions about this Privacy Policy, App Store privacy disclosures, or BZNS Cards:',
+            'Email: support@aplivox.com',
+            'Organization: ApliVox Digital Innovation & Software Engineering',
+            'Website: https://aplivox.com',
+            'Canonical Privacy URL: https://aplivox.com/privacy/bznscards',
+          ],
+        },
+      ],
+    },
+  },
 ];
 
 export const COMPANY_INFO = {
@@ -486,7 +617,7 @@ export const CORPORATE_PRIVACY_POLICY: AppPrivacyPolicy = {
       title: '3. Customer Support Inquiries',
       content: [
         'When you contact our support desk via support@aplivox.com, we receive your email address, message body, and any attachments you provide.',
-        'We use this information exclusively to resolve your support inquiry or troubleshoot technical issues with iSounds, MyHabitsBloom, or iMotorLog.',
+        'We use this information exclusively to resolve your support inquiry or troubleshoot technical issues with iSounds, MyHabitsBloom, iMotorLog, or BZNS Cards.',
         'We never sell your email address to mailing lists or marketing aggregators.',
       ],
     },
@@ -498,6 +629,7 @@ export const CORPORATE_PRIVACY_POLICY: AppPrivacyPolicy = {
         '• iSounds (https://aplivox.com/privacy/isounds): On-device soundboard featuring Google Ads (AdMob) with ATT/GDPR consent controls, Apple StoreKit in-app purchases, and zero audio recording.',
         '• MyHabitsBloom (https://aplivox.com/privacy/myhabitsbloom): Offline-first mindful habit tracker with MyHabitsBloom Pro StoreKit subscriptions, local storage, and CSV export.',
         '• iMotorLog (https://aplivox.com/privacy/imotorlog): Vehicle garage and maintenance tracker with sandboxed device logs and iMotorLog Pro StoreKit subscriptions.',
+        '• BZNS Cards (https://aplivox.com/privacy/bznscards): Business card scanner and digital card wallet with on-device OCR, local scan storage, and BZNS Cards Pro StoreKit upgrades.',
       ],
     },
     {

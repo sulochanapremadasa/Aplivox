@@ -28,6 +28,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialAppId }) 
     if (selectedApp === 'isounds') return 'iSounds Support & Feedback';
     if (selectedApp === 'myhabitsbloom') return 'MyHabitsBloom Support & Feedback';
     if (selectedApp === 'imotorlog') return 'iMotorLog Support & Feedback';
+    if (selectedApp === 'bznscards') return 'BZNS Cards Support & Feedback';
     return 'ApliVox Support Inquiry';
   };
 
@@ -62,7 +63,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialAppId }) 
             Contact Us & Support
           </h2>
           <p className="text-sm sm:text-base text-slate-300">
-            Have questions regarding iSounds, MyHabitsBloom, iMotorLog, or our corporate privacy practices? Reach out directly to our engineering support team.
+            Have questions regarding iSounds, MyHabitsBloom, iMotorLog, BZNS Cards, or our corporate privacy practices? Reach out directly to our engineering support team.
           </p>
         </div>
 
@@ -134,6 +135,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialAppId }) 
                   <option value="isounds">iSounds (Soundboard iOS App)</option>
                   <option value="myhabitsbloom">MyHabitsBloom (Habit Tracker iOS App)</option>
                   <option value="imotorlog">iMotorLog (Garage & Service Tracker iOS App)</option>
+                  <option value="bznscards">BZNS Cards (Business Card Scanner iOS App)</option>
                 </select>
               </div>
 

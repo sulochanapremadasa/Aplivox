@@ -31,6 +31,7 @@ export const AppsHorizontalScroll: React.FC<AppsHorizontalScrollProps> = ({
     isounds: false,
     myhabitsbloom: false,
     imotorlog: false,
+    bznscards: false,
   });
 
   const videoRefs = useRef<Record<string, HTMLVideoElement | null>>({});
@@ -330,8 +331,8 @@ export const AppsHorizontalScroll: React.FC<AppsHorizontalScrollProps> = ({
 
         {/* Scroll helper tip */}
         <div className="mt-4 flex items-center justify-between text-xs text-slate-400 px-1">
-          <span>Tip: Swipe or drag horizontally to view all 3 apps.</span>
-          <span className="hidden sm:inline">iSounds &amp; MyHabitsBloom available on the Apple App Store · iMotorLog coming soon.</span>
+          <span>Tip: Swipe or drag horizontally to view all {APPS_DATA.length} apps.</span>
+          <span className="hidden sm:inline">iSounds &amp; MyHabitsBloom available on the Apple App Store · iMotorLog &amp; BZNS Cards coming soon.</span>
         </div>
       </div>
     </section>

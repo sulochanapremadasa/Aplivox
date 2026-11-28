@@ -83,10 +83,10 @@ export const Hero: React.FC<HeroProps> = ({
         <div className="mt-16 pt-8 border-t border-slate-800/80 grid grid-cols-2 lg:grid-cols-4 gap-6">
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left space-y-1">
             <div className="text-2xl sm:text-3xl font-extrabold text-white font-mono tabular-nums tracking-tight">
-              03
+              {String(APPS_DATA.length).padStart(2, '0')}
             </div>
             <div className="text-xs font-semibold text-slate-300">Flagship Mobile Apps</div>
-            <div className="text-[12px] text-slate-400">iSounds, MyHabitsBloom & iMotorLog</div>
+            <div className="text-[12px] text-slate-400">iSounds, MyHabitsBloom, iMotorLog &amp; BZNS Cards</div>
           </div>
 
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left space-y-1">

@@ -96,7 +96,9 @@ export const PrivacyPolicyViewer: React.FC<PrivacyPolicyViewerProps> = ({
         );
       } else if (lower.startsWith('https://aplivox.com') || lower === 'aplivox.com') {
         const href = lower.startsWith('http') ? rawToken : `https://${rawToken}`;
-        const privacyMatch = lower.match(/aplivox\.com\/privacy\/(isounds|myhabitsbloom|habitbloom|imotorlog|motorlog)/);
+        const privacyMatch = lower.match(
+          /aplivox\.com\/privacy\/(isounds|myhabitsbloom|habitbloom|imotorlog|motorlog|bznscard|bznscards|bzns-card|bzns-cards)/
+        );
         const isCorporatePrivacy = lower === 'https://aplivox.com/privacy';
 
         parts.push(
@@ -108,7 +110,13 @@ export const PrivacyPolicyViewer: React.FC<PrivacyPolicyViewerProps> = ({
                 e.preventDefault();
                 const slug = privacyMatch[1];
                 const normalized =
-                  slug === 'habitbloom' ? 'myhabitsbloom' : slug === 'motorlog' ? 'imotorlog' : slug;
+                  slug === 'habitbloom'
+                    ? 'myhabitsbloom'
+                    : slug === 'motorlog'
+                    ? 'imotorlog'
+                    : slug === 'bznscard' || slug === 'bznscards' || slug === 'bzns-card' || slug === 'bzns-cards'
+                    ? 'bznscards'
+                    : slug;
                 onSelectPolicy(normalized);
               } else if (isCorporatePrivacy && onSelectPolicy) {
                 e.preventDefault();
