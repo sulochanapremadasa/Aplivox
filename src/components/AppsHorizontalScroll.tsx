@@ -332,7 +332,7 @@ export const AppsHorizontalScroll: React.FC<AppsHorizontalScrollProps> = ({
         {/* Scroll helper tip */}
         <div className="mt-4 flex items-center justify-between text-xs text-slate-400 px-1">
           <span>Tip: Swipe or drag horizontally to view all {APPS_DATA.length} apps.</span>
-          <span className="hidden sm:inline">iSounds &amp; MyHabitsBloom available on the Apple App Store · iMotorLog &amp; BZNS Cards coming soon.</span>
+          <span className="hidden sm:inline">iSounds, MyHabitsBloom &amp; BZNS Cards available on the Apple App Store · iMotorLog coming soon.</span>
         </div>
       </div>
     </section>

@@ -423,6 +423,7 @@ export const APPS_DATA: MobileApp[] = [
     accentBg: 'bg-amber-500/10',
     accentText: 'text-amber-400',
     videoSrc: './assets/aistudio/BZNS_Card_Promo_2082f6ce.mp4',
+    appStoreUrl: 'https://apps.apple.com/us/app/bzns-cards-business-card/id6837733960',
     description:
       'Turn the business cards you collect into contacts you can actually find. Scan front and double-sided cards with on-device text recognition, add meeting notes and color-coded tags, and follow up in a tap via Call, Messages, WhatsApp, or Apple Contacts.',
     highlights: [
