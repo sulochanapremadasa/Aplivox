@@ -315,6 +315,7 @@ export const APPS_DATA: MobileApp[] = [
     accentBg: 'bg-cyan-500/10',
     accentText: 'text-cyan-400',
     videoSrc: './assets/aistudio/iMotorLog_Promo_4d6ae76d.mp4',
+    appStoreUrl: 'https://apps.apple.com/us/app/imotorlog/id6836202135',
     description:
       'A comprehensive vehicle garage manager and maintenance history tracker. Log services, oil changes, repairs, odometer readings, and costs, while assigning drivers with license expiry records.',
     highlights: [
